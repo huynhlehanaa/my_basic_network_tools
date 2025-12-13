@@ -1,0 +1,61 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run ping.exe",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/ping_main.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/mingw64/bin/gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "build-ping"
+        },
+        {
+            "name": "Run scanip.exe",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/scanip_main.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/mingw64/bin/gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "build-scanip"
+        }, 
+        {
+            "name": "Run dns.exe",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/dns_main.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/mingw64/bin/gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "build-dns"
+        },
+        {
+            "name": "Run tracert.exe",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/tracert_main.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/mingw64/bin/gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "build-tracert"
+        }
+    ]
+}
